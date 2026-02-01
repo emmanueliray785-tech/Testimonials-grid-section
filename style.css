@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  font-size: 13px;
+  background-color: hsl(214, 17%, 92%);
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.top {
+  margin: 40px auto 10px;
+  max-width: 967px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-areas:
+    "card card team such"
+    "jean pat pat such ";
+  gap: 10px;
+}
+.top img {
+  border-radius: 50%;
+}
+
+.card {
+  border-radius: 10px;
+  padding: 20px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card h1 {
+  font-size: 150%;
+  margin: 0px 0px 10px 0px;
+}
+
+.daniel {
+  grid-area: card;
+  background-color: hsl(263, 55%, 52%);
+}
+
+.team {
+  grid-area: team;
+  background-color: hsl(217, 19%, 35%);
+}
+
+.Jean {
+  grid-area: jean;
+  background-color: hsl(0, 0%, 100%);
+}
+
+.pat {
+  grid-area: pat;
+  background-color: hsl(219, 29%, 14%);
+}
+
+.such {
+  grid-area: such;
+  background-color: hsl(0, 0%, 100%);
+}
+
+.daniel,
+.team,
+.pat,
+h1 p {
+  color: White;
+}
+
+.card .icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card .profil span {
+  font-weight: 500;
+}
+
+.card .profil img {
+  border-radius: 50%;
+}
+
+@media screen and (max-width: 768px) {
+  .top {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas:
+      "card"
+      "team"
+      "such"
+      "jean"
+      "pat";
+    gap: 20px;
+    flex-direction: column;
+    margin: 0;
+    padding: 20px;
+  }
+}
